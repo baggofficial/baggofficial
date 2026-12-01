@@ -1,6 +1,6 @@
 **Software Engineer** · M.Sc. Software Engineering, University of Southern Denmark · Odense, Denmark
 
-I build full-stack web and mobile applications, from database and API to user interface, and I run my own production web shop. I've delivered two industry projects with Pentia A/S and built research software at SDU. Outside of work I develop audio plugins.
+I build full-stack web and mobile applications, from database and API to user interface, and I run my own production web shop. I've delivered two industry projects with Pentia A/S and built research software at SDU. Outside of work I produce music and develop audio plugins.
 
 ### Tech stack
 

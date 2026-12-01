@@ -49,4 +49,4 @@ A dashboard for Danish energy consumption data with an interface that adapts to 
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/mathias-bagger-nielsen-522727183/) · [m.bagger.nielsen@gmail.com](mailto:m.bagger.nielsen@gmail.com) · [thebaggpack.com](https://thebaggpack.com)
+[LinkedIn](https://www.linkedin.com/in/mathias-bagger-nielsen-522727183/) · [thebaggpack.com](https://thebaggpack.com)

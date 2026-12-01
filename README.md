@@ -43,7 +43,7 @@ A web shop designed, built and operated solo in production, selling a digital pr
 A mobile app for residents, an administration website and a backend API, with role-based access control, real-time chat, authentication and case-management workflows.\
 `React Native` `React` `Ruby on Rails` `PostgreSQL`
 
-**Adaptive energy dashboard** · SDU research project, funded by Energi Fyn\
+**Adaptive energy dashboard** · SDU research project\
 A dashboard for Danish energy consumption data with an interface that adapts to the user through facial emotion recognition and reinforcement learning.\
 `React` `FastAPI` `Python`
 

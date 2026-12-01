@@ -29,22 +29,22 @@ I build full-stack web and mobile applications, from database and API to user in
 
 ### Selected projects
 
-**[MUVMNT LFO](https://github.com/baggofficial/MUVMNT-LFO)**
-A free VST3 volume-shaper plugin for Windows and macOS. The user draws a curve and the plugin shapes the audio along it, synced to the host's tempo. Includes a bezier curve editor, a multiband mode with crossover and dynamic-EQ filters, curve generation from a sidechain signal, and automated tests and CI builds for both platforms.
+**[MUVMNT LFO](https://github.com/baggofficial/MUVMNT-LFO)**\
+A free VST3 volume-shaper plugin for Windows and macOS. The user draws a curve and the plugin shapes the audio along it, synced to the host's tempo. Includes a bezier curve editor, a multiband mode with crossover and dynamic-EQ filters, curve generation from a sidechain signal, and automated tests and CI builds for both platforms.\
 `C++` `JUCE` `CMake` `GitHub Actions`
 
 <a href="https://github.com/baggofficial/MUVMNT-LFO"><img src="https://raw.githubusercontent.com/baggofficial/MUVMNT-LFO/main/docs/images/single-dark.png" alt="MUVMNT LFO curve editor" width="600"></a>
 
-**[thebaggpack.com](https://thebaggpack.com)**
-A web shop designed, built and operated solo in production, selling a digital product to music producers. Payments are handled through Stripe webhooks, and buyers receive expiring download links by email.
+**[thebaggpack.com](https://thebaggpack.com)**\
+A web shop designed, built and operated solo in production, selling a digital product to music producers. Payments are handled through Stripe webhooks, and buyers receive expiring download links by email.\
 `Next.js` `TypeScript` `Tailwind CSS` `Cloudflare Pages` `Stripe` `Resend`
 
-**Property management platform** · Master's thesis, in collaboration with Pentia A/S
-A mobile app for residents, an administration website and a backend API, with role-based access control, real-time chat, authentication and case-management workflows.
+**Property management platform** · Master's thesis, in collaboration with Pentia A/S\
+A mobile app for residents, an administration website and a backend API, with role-based access control, real-time chat, authentication and case-management workflows.\
 `React Native` `React` `Ruby on Rails` `PostgreSQL`
 
-**Adaptive energy dashboard** · SDU research project, funded by Energi Fyn
-A dashboard for Danish energy consumption data with an interface that adapts to the user through facial emotion recognition and reinforcement learning.
+**Adaptive energy dashboard** · SDU research project, funded by Energi Fyn\
+A dashboard for Danish energy consumption data with an interface that adapts to the user through facial emotion recognition and reinforcement learning.\
 `React` `FastAPI` `Python`
 
 ### Contact

@@ -33,7 +33,7 @@ I build full-stack web and mobile applications, from database and API to user in
 A free VST3 volume-shaper plugin for Windows and macOS. The user draws a curve and the plugin shapes the audio along it, synced to the host's tempo. Includes a bezier curve editor, a multiband mode with crossover and dynamic-EQ filters, curve generation from a sidechain signal, and automated tests and CI builds for both platforms.\
 `C++` `JUCE` `CMake` `GitHub Actions`
 
-<a href="https://github.com/baggofficial/MUVMNT-LFO"><img src="https://raw.githubusercontent.com/baggofficial/MUVMNT-LFO/main/docs/images/single-dark.png" alt="MUVMNT LFO curve editor" width="600"></a>
+<!--- <a href="https://github.com/baggofficial/MUVMNT-LFO"><img src="https://raw.githubusercontent.com/baggofficial/MUVMNT-LFO/main/docs/images/single-dark.png" alt="MUVMNT LFO curve editor" width="600"></a> --->
 
 **[thebaggpack.com](https://thebaggpack.com)**\
 A web shop designed, built and operated solo in production, selling a digital product to music producers. Payments are handled through Stripe webhooks, and buyers receive expiring download links by email.\
